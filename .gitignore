@@ -1,0 +1,10 @@
+credentials.txt
+*.tfstate
+*.tfstate.backup
+.terraform.lock.*
+.terraform
+.env
+environ
+urban_logic.csv
+.airflowignore
+exampledag.py
